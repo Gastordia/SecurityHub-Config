@@ -1,0 +1,17 @@
+[
+  { "name": "Web Application Penetration Test" },
+  { "name": "Mobile Application Penetration Test" },
+  { "name": "Network Infrastructure Penetration Test" },
+  { "name": "API Security Assessment" },
+  { "name": "Cloud Security Assessment" },
+  { "name": "Red Team Exercise" },
+  { "name": "Social Engineering Assessment" },
+  { "name": "Wireless Network Assessment" },
+  { "name": "Physical Security Assessment" },
+  { "name": "Active Directory / Internal Network Assessment" },
+  { "name": "Source Code Review" },
+  { "name": "IoT / Embedded Device Assessment" },
+  { "name": "Thick Client Penetration Test" },
+  { "name": "Vulnerability Assessment" },
+  { "name": "Compliance Assessment" }
+]

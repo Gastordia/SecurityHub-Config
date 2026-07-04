@@ -1,0 +1,17 @@
+[
+  { "name": "OWASP Top 10 (2021)" },
+  { "name": "OWASP Top 10 API Security (2023)" },
+  { "name": "OWASP Mobile Top 10 (2024)" },
+  { "name": "PTES (Penetration Testing Execution Standard)" },
+  { "name": "NIST SP 800-115" },
+  { "name": "NIST Cybersecurity Framework (CSF 2.0)" },
+  { "name": "ISO/IEC 27001:2022" },
+  { "name": "PCI DSS v4.0" },
+  { "name": "HIPAA Security Rule" },
+  { "name": "CVSS v3.1" },
+  { "name": "CWE Top 25 (2024)" },
+  { "name": "MITRE ATT&CK" },
+  { "name": "TIBER-EU" },
+  { "name": "CREST" },
+  { "name": "CHECK (NCSC)" }
+]
